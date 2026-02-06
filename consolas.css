@@ -1,0 +1,31 @@
+/* Normal */
+@font-face {
+  font-family: 'Consolas';
+  src: url('Consolas-Font/CONSOLA.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'Consolas';
+  src: url('Consolas-Font/CONSOLAB.TTF') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Italic */
+@font-face {
+  font-family: 'Consolas';
+  src: url('Consolas-Font/consolai.ttf') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* Bold Italic */
+@font-face {
+  font-family: 'Consolas';
+  src: url('Consolas-Font/consolaz.ttf') format('truetype');
+  font-weight: bold;
+  font-style: italic;
+}
